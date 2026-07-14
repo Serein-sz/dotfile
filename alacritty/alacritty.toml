@@ -1,0 +1,9 @@
+[window]
+padding = { x = 14, y = 24 }
+decorations = "Transparent"
+opacity = 0.7
+blur = true
+
+[font]
+normal = { family = "Maple Mono NF CN" }
+size = 14
